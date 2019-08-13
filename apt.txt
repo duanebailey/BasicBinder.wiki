@@ -1,2 +1,0 @@
-povray
-imagemagick
