@@ -1,0 +1,6 @@
+- [Home](Home)
+- Resources
+  - [Ambrosia Reference](Reference)
+  - [The Ambrosia Cookbook](Cookbook)
+- [Frequently Asked Questions](FAQ)
+- [License](License)
